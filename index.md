@@ -52,5 +52,6 @@ I coordinated the schedule, tracked the deliverables, checked completion evidenc
 <div class="actions">
 <a class="button" href="https://github.com/mc653292/data-science-project">Code, results and reproduction guide</a>
 <a href="https://youtu.be/aHz-6d9U8PM">Individual demo</a>
+<a href="https://youtu.be/ojF2JFD4qnI">Full Individual FinalStory</a>
 <a href="https://youtu.be/j8Phahu1J94">Team demo</a>
 </div>
