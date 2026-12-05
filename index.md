@@ -43,7 +43,7 @@ We used historical Ames sales, explored missing values and the sale-price distri
   <figcaption>QualityTotalSF had the highest average absolute contribution to model predictions across the first 300 test rows.</figcaption>
 </figure>
 
-**Limitation:** The same folds were used to choose the final model. Independent validation on newer sales would help establish whether the model generalises beyond this historical Ames dataset.
+Limitation: The same five folds were used to compare and select models, so the reported error comes from historical Ames data used in model selection. A simple next step is to hold out a separate set of newer sales records and test the final model once on that untouched set to check generalisability.
 
 ### My contribution
 
